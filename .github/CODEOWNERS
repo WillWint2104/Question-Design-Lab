@@ -1,0 +1,5 @@
+# Default owner for everything
+* @WillWint2104
+
+# Renderer block must stay in sync with Lesson Forge — flag any change
+/src/App.jsx @WillWint2104
